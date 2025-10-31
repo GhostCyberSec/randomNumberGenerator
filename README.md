@@ -1,1 +1,3 @@
 # randomNumberGenerator
+
+By: Igor Carvalho
